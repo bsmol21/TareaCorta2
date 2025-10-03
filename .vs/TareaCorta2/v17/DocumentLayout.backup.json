@@ -1,0 +1,164 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\bsmez\\source\\repos\\TareaCorta2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E183B81C-A031-4417-86F4-39629182352D}|TareaCorta2\\TareaCorta2.vcxproj|C:\\Users\\bsmez\\source\\repos\\TareaCorta2\\TareaCorta2\\AA_Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E183B81C-A031-4417-86F4-39629182352D}|TareaCorta2\\TareaCorta2.vcxproj|solutionrelative:TareaCorta2\\AA_Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E183B81C-A031-4417-86F4-39629182352D}|TareaCorta2\\TareaCorta2.vcxproj|C:\\Users\\bsmez\\source\\repos\\TareaCorta2\\TareaCorta2\\listaS.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E183B81C-A031-4417-86F4-39629182352D}|TareaCorta2\\TareaCorta2.vcxproj|solutionrelative:TareaCorta2\\listaS.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E183B81C-A031-4417-86F4-39629182352D}|TareaCorta2\\TareaCorta2.vcxproj|C:\\Users\\bsmez\\source\\repos\\TareaCorta2\\TareaCorta2\\Bicola.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E183B81C-A031-4417-86F4-39629182352D}|TareaCorta2\\TareaCorta2.vcxproj|solutionrelative:TareaCorta2\\Bicola.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E183B81C-A031-4417-86F4-39629182352D}|TareaCorta2\\TareaCorta2.vcxproj|C:\\Users\\bsmez\\source\\repos\\TareaCorta2\\TareaCorta2\\listaS.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E183B81C-A031-4417-86F4-39629182352D}|TareaCorta2\\TareaCorta2.vcxproj|solutionrelative:TareaCorta2\\listaS.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E183B81C-A031-4417-86F4-39629182352D}|TareaCorta2\\TareaCorta2.vcxproj|C:\\Users\\bsmez\\source\\repos\\TareaCorta2\\TareaCorta2\\Bicola.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E183B81C-A031-4417-86F4-39629182352D}|TareaCorta2\\TareaCorta2.vcxproj|solutionrelative:TareaCorta2\\Bicola.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E183B81C-A031-4417-86F4-39629182352D}|TareaCorta2\\TareaCorta2.vcxproj|C:\\Users\\bsmez\\source\\repos\\TareaCorta2\\TareaCorta2\\nodo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E183B81C-A031-4417-86F4-39629182352D}|TareaCorta2\\TareaCorta2.vcxproj|solutionrelative:TareaCorta2\\nodo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E183B81C-A031-4417-86F4-39629182352D}|TareaCorta2\\TareaCorta2.vcxproj|C:\\Users\\bsmez\\source\\repos\\TareaCorta2\\TareaCorta2\\nodo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E183B81C-A031-4417-86F4-39629182352D}|TareaCorta2\\TareaCorta2.vcxproj|solutionrelative:TareaCorta2\\nodo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\bsmez\\source\\repos\\TareaCorta2\\TareaCorta2\\Arch1.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:TareaCorta2\\Arch1.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Arch1.txt",
+              "DocumentMoniker": "C:\\Users\\bsmez\\source\\repos\\TareaCorta2\\TareaCorta2\\Arch1.txt",
+              "RelativeDocumentMoniker": "TareaCorta2\\Arch1.txt",
+              "ToolTip": "C:\\Users\\bsmez\\source\\repos\\TareaCorta2\\TareaCorta2\\Arch1.txt",
+              "RelativeToolTip": "TareaCorta2\\Arch1.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-10-03T05:48:14.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Bicola.h",
+              "DocumentMoniker": "C:\\Users\\bsmez\\source\\repos\\TareaCorta2\\TareaCorta2\\Bicola.h",
+              "RelativeDocumentMoniker": "TareaCorta2\\Bicola.h",
+              "ToolTip": "C:\\Users\\bsmez\\source\\repos\\TareaCorta2\\TareaCorta2\\Bicola.h",
+              "RelativeToolTip": "TareaCorta2\\Bicola.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-03T04:02:30.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Bicola.cpp",
+              "DocumentMoniker": "C:\\Users\\bsmez\\source\\repos\\TareaCorta2\\TareaCorta2\\Bicola.cpp",
+              "RelativeDocumentMoniker": "TareaCorta2\\Bicola.cpp",
+              "ToolTip": "C:\\Users\\bsmez\\source\\repos\\TareaCorta2\\TareaCorta2\\Bicola.cpp*",
+              "RelativeToolTip": "TareaCorta2\\Bicola.cpp*",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADAAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-03T03:33:22.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "nodo.cpp",
+              "DocumentMoniker": "C:\\Users\\bsmez\\source\\repos\\TareaCorta2\\TareaCorta2\\nodo.cpp",
+              "RelativeDocumentMoniker": "TareaCorta2\\nodo.cpp",
+              "ToolTip": "C:\\Users\\bsmez\\source\\repos\\TareaCorta2\\TareaCorta2\\nodo.cpp",
+              "RelativeToolTip": "TareaCorta2\\nodo.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-03T03:26:42.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "listaS.cpp",
+              "DocumentMoniker": "C:\\Users\\bsmez\\source\\repos\\TareaCorta2\\TareaCorta2\\listaS.cpp",
+              "RelativeDocumentMoniker": "TareaCorta2\\listaS.cpp",
+              "ToolTip": "C:\\Users\\bsmez\\source\\repos\\TareaCorta2\\TareaCorta2\\listaS.cpp",
+              "RelativeToolTip": "TareaCorta2\\listaS.cpp",
+              "ViewState": "AgIAACgAAAAAAAAAAAAqwD0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-03T03:24:10.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "nodo.h",
+              "DocumentMoniker": "C:\\Users\\bsmez\\source\\repos\\TareaCorta2\\TareaCorta2\\nodo.h",
+              "RelativeDocumentMoniker": "TareaCorta2\\nodo.h",
+              "ToolTip": "C:\\Users\\bsmez\\source\\repos\\TareaCorta2\\TareaCorta2\\nodo.h",
+              "RelativeToolTip": "TareaCorta2\\nodo.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-03T03:23:49.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "listaS.h",
+              "DocumentMoniker": "C:\\Users\\bsmez\\source\\repos\\TareaCorta2\\TareaCorta2\\listaS.h",
+              "RelativeDocumentMoniker": "TareaCorta2\\listaS.h",
+              "ToolTip": "C:\\Users\\bsmez\\source\\repos\\TareaCorta2\\TareaCorta2\\listaS.h",
+              "RelativeToolTip": "TareaCorta2\\listaS.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-03T03:23:46.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AA_Main.cpp",
+              "DocumentMoniker": "C:\\Users\\bsmez\\source\\repos\\TareaCorta2\\TareaCorta2\\AA_Main.cpp",
+              "RelativeDocumentMoniker": "TareaCorta2\\AA_Main.cpp",
+              "ToolTip": "C:\\Users\\bsmez\\source\\repos\\TareaCorta2\\TareaCorta2\\AA_Main.cpp",
+              "RelativeToolTip": "TareaCorta2\\AA_Main.cpp",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAqwCEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-02T18:56:34.407Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
