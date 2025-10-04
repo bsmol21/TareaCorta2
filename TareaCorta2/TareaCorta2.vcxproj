@@ -127,11 +127,15 @@
     <ClCompile Include="listaS.cpp" />
     <ClCompile Include="AA_Main.cpp" />
     <ClCompile Include="nodo.cpp" />
+    <ClCompile Include="Pila_nodos.cpp" />
+    <ClCompile Include="Tabla_Comparaciones.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Bicola.h" />
     <ClInclude Include="listaS.h" />
     <ClInclude Include="nodo.h" />
+    <ClInclude Include="Pila_nodos.h" />
+    <ClInclude Include="Tabla_Comparaciones.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

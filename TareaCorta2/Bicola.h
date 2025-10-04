@@ -15,8 +15,8 @@ public:
     Bicola();
     bool estaVacia();
     bool estaLlena();
-    void insertarFrente(string v);
-    void insertarFinal(string v);
+    void insertarFrente(ifstream& v);
+    void insertarFinal(ifstream& v);
     void eliminarFrente();
     void eliminarFinal();
     void mostrar();

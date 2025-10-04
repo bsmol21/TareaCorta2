@@ -2,6 +2,8 @@
 #include <iostream>
 #include <string>
 #include "Bicola.h"
+#include <sstream>
+#include <fstream>
 
 using namespace std;
 
@@ -23,42 +25,53 @@ using namespace std;
         return cantidad == TAM;
     }
 
-    void Bicola::insertarFrente(string valor) {
+    void Bicola::insertarFrente(ifstream& archivo) {
         if (estaLlena()) {
             cout << "Bicola llena. No se puede insertar al frente.\n";
             return;
         }
         else
         {
-            datos[frente]->InsertarFinal(valor);
-            cout << "Insertado al frente: " << valor << endl;
+            frente = (frente - 1 + TAM) % TAM;
+            string linea;
+            string temp;
+            while (getline(archivo, linea)) {
+                stringstream ss(linea);
+                getline(ss, temp);
+                datos[frente]->InsertarFinal(temp);
+                cout << "Insertado al frente: " << temp << endl;
+            }
+            cantidad++;
+            
+            
         }
     }
 
-    void Bicola::insertarFinal(string valor) {
+    void Bicola::insertarFinal(ifstream& archivo) {
         if (estaLlena()) {
             cout << "Bicola llena. No se puede insertar al final.\n";
             return;
         }
         else
         {
-            if (fondo < 0) {
-                datos[fondo + TAM]->InsertarFinal(valor);
+            fondo = (fondo + 1) % TAM;
+            string linea;
+            string temp;
+            while (getline(archivo, linea)) {
+                stringstream ss(linea);
+                getline(ss, temp);
+                datos[fondo]->InsertarFinal(temp);
+                cout << "Insertado al final: " << temp << endl;
             }
-            else {
-                datos[fondo]->InsertarFinal(valor);
-            }
-            cout << "Insertado al final: " << valor << endl;
+            cantidad++;
         }
     }
 
     void Bicola::actualizar_fondo() {
-        cantidad++;
         fondo = (fondo + 1) % TAM;
     }
 
     void Bicola::actualizar_frente() {
-        cantidad++;
         frente = (frente - 1 + TAM) % TAM;
     }
 
@@ -90,12 +103,17 @@ using namespace std;
         }
         else
         {
-            cout << "Contenido de la bicola: ";
+            cout << "Contenido de la bicola:\n ";
             int i = frente;
             for (int pos = 0; pos < cantidad; pos++)
             {
                 datos[i]->Mostrar();
                 i = (i + 1) % TAM;
+                cout << endl;
             }
+            /*for (int pos = frente; pos != fondo;pos++) {
+                datos[pos]->Mostrar();
+                cout << endl;
+            }*/
         }
     }

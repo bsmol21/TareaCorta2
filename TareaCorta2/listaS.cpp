@@ -206,7 +206,7 @@ void listaS::Mostrar()
     {
         while (aux)
         {
-            cout << aux->valor << endl;
+            cout << aux->valor;
             aux = aux->siguiente;
         }
     }
